@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:38bdf8&height=220&section=header&text=SUNG%20JE%20PARK&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Systems%20%7C%20Blockchain%20%7C%20Core%20CS&descAlignY=58" alt="SUNG JE PARK header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:38bdf8&height=220&section=header&text=SUNG%20JE%20PARK&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=NPU%20Compiler%20%7C%20Systems%20%7C%20Blockchain%20VM&descAlignY=58" alt="SUNG JE PARK header" />
 </p>
 
 <p align="center">
-  Systems-minded developer focused on low-level software, blockchain core, and reliable engineering.
+  Backend compiler engineer working on NPU software and hardware-aware optimization.
   <br />
-  I want to build things at the boundary between hardware and software, and work with people in a calm, practical way.
+  Interested in low-level systems, virtual machines, and execution engines across AI and blockchain systems.
 </p>
 
 <p align="center">
@@ -31,42 +31,34 @@
 
 ## About Me
 
-- I'm interested in low-level systems optimization, blockchain core systems, and AI systems.
-- I value strong fundamentals, readable code, and clear communication, and I aim to be someone who is easy to work with on a team.
+- I'm an **NPU Compiler Engineer at Mobilint**, working primarily on compiler backend and hardware-aware optimization.
+- I'm interested in **compiler backends, runtime systems, virtual machines, and performance-sensitive software**.
+- I'm currently exploring **blockchain execution engines and VMs**, particularly the systems problems shared with compiler and runtime design.
+- I value strong fundamentals, readable code, and engineering decisions grounded in how the underlying system actually works.
 
 ## Tech Stack
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white" alt="Solidity" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="CUDA" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
-  <img src="https://img.shields.io/badge/OpenSearch-005EB8?style=for-the-badge&logo=opensearch&logoColor=white" alt="OpenSearch" />
-  <img src="https://img.shields.io/badge/RAG-111827?style=for-the-badge" alt="RAG" />
-</p>
+## What I Work On
 
-<p align="center">
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=20232A" alt="React" />
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
-</p>
+- Compiler backend development for NPUs
+- Hardware-aware optimization and code generation
+- Memory, scheduling, and execution problems close to the hardware
+- Performance analysis across compiler, runtime, and accelerator boundaries
 
-## What I Like Building
+## What I'm Exploring
 
-- Low-level systems and performance-sensitive software
-- Blockchain core systems and execution-layer implementations
-- Products, or the systems behind them, built by combining business thinking with computer science thinking
-
-## GitHub Highlights
-
-<p align="center">
-  <img src="https://trophy.benkou.dev/?username=dotcom07&theme=flat&no-frame=true&no-bg=true&margin-w=12&column=4" alt="dotcom07 trophies" />
-</p>
+- Virtual machine and runtime implementation
+- EVM and other VM architectures
+- High-performance systems programming in Rust and C++
