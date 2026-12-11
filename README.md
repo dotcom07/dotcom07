@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:38bdf8&height=220&section=header&text=SUNG%20JE%20PARK&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=NPU%20Compiler%20%7C%20Systems%20%7C%20Blockchain%20VM&descAlignY=58" alt="SUNG JE PARK header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:38bdf8&height=220&section=header&text=SUNG%20JE%20PARK&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Compilers%20%7C%20Runtime%20Systems%20%7C%20Virtual%20Machines&descAlignY=58" alt="SUNG JE PARK header" />
 </p>
 
 <p align="center">
-  Backend compiler engineer working on NPU software and hardware-aware optimization.
+  Compiler backend engineer working on NPU software and hardware-aware optimization.
   <br />
-  Interested in low-level systems, virtual machines, and execution engines across AI and blockchain systems.
+  Interested in compiler infrastructure, runtime systems, virtual machines, and low-level performance engineering.
 </p>
 
 <p align="center">
@@ -31,9 +31,9 @@
 
 ## About Me
 
-- I'm an **NPU Compiler Engineer at Mobilint**, working primarily on compiler backend and hardware-aware optimization.
-- I'm interested in **compiler backends, runtime systems, virtual machines, and performance-sensitive software**.
-- I'm currently exploring **blockchain execution engines and VMs**, particularly the systems problems shared with compiler and runtime design.
+- I'm an **NPU Compiler Engineer at Mobilint**, working primarily on compiler backend development and hardware-aware optimization.
+- I'm interested in **compiler infrastructure, runtime systems, and virtual machine architectures**.
+- I'm particularly interested in performance optimization across different layers of abstraction, from hardware to execution engines.
 - I value strong fundamentals, readable code, and engineering decisions grounded in how the underlying system actually works.
 
 ## Tech Stack
@@ -57,8 +57,14 @@
 - Memory, scheduling, and execution problems close to the hardware
 - Performance analysis across compiler, runtime, and accelerator boundaries
 
+## Open Source Contributions
+
+- **[Wasmtime](https://github.com/bytecodealliance/wasmtime)** — WebAssembly runtimes, compiler optimizations, and interpreter performance.
+
 ## What I'm Exploring
 
-- Virtual machine and runtime implementation
-- EVM and other VM architectures
+- Virtual machine internals and runtime implementation
+- Compiler IR design and optimization
+- Instruction selection and code generation
+- Interpreter and JIT compilation
 - High-performance systems programming in Rust and C++
