@@ -30,8 +30,7 @@
 
 - I'm an **NPU Compiler Engineer at Mobilint**, working primarily on compiler backend development and hardware-aware optimization.
 - I'm interested in **compiler infrastructure, runtime systems, and virtual machine architectures**.
-- I'm particularly interested in performance optimization across different layers of abstraction, from hardware to execution engines.
-- I value strong fundamentals, readable code, and engineering decisions grounded in how the underlying system actually works.
+- I'm particularly interested in performance optimization grounded in the details of hardware and operating systems.
 
 ## Tech Stack
 
