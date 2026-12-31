@@ -1,6 +1,8 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:38bdf8&height=220&section=header&text=SUNG%20JE%20PARK&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Compilers%20%7C%20Runtime%20Systems%20%7C%20Virtual%20Machines&descAlignY=58" alt="SUNG JE PARK header" />
-</p>
+<h1 align="center">
+  Sung Je Park
+  <br />
+  <img src="fox.svg" width="100%" alt="A pixel fox that walks, runs, pounces, looks around, and sleeps" />
+</h1>
 
 <p align="center">
   Compiler backend engineer working on NPU software and hardware-aware optimization.
@@ -60,3 +62,5 @@
 - Instruction selection and code generation
 - Interpreter and JIT compilation
 - High-performance systems programming in Rust and C++
+
+<sub>Fox sprites by <a href="https://elthen.itch.io/2d-pixel-art-fox-sprites">Elthen</a></sub>
