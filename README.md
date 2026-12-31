@@ -9,11 +9,8 @@
 </p>
 
 <p align="center">
-  <a href="https://regal-weather-603.notion.site/35d6dc69e5dc80d18eb8f89b0e43abe0">
-    <img src="https://img.shields.io/badge/Portfolio-KR-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Portfolio in Korean on Notion" />
-  </a>
-  <a href="https://www.notion.so/PORTFOLIO-SUNGJE-PARK-en-35d6dc69e5dc80968d9edc8c87d36cb8">
-    <img src="https://img.shields.io/badge/Portfolio-EN-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Portfolio in English on Notion" />
+  <a href="https://dotcom07.github.io/">
+    <img src="https://img.shields.io/badge/Website-0F172A?style=for-the-badge&logo=githubpages&logoColor=white" alt="Website" />
   </a>
 </p>
 
@@ -40,14 +37,9 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="CUDA" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
 </p>
 
 ## What I Work On
@@ -60,6 +52,7 @@
 ## Open Source Contributions
 
 - **[Wasmtime](https://github.com/bytecodealliance/wasmtime)** — WebAssembly runtimes, compiler optimizations, and interpreter performance.
+  - Writing a blog series, **[Learn Wasmtime Internals](https://dotcom07.github.io/learn-wasmtime/)**: building a mini WebAssembly runtime in Rust.
 
 ## What I'm Exploring
 
